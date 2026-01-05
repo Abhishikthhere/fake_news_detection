@@ -91,7 +91,7 @@ fake_news_detection/
    cd fake_news_detection
    ```
 
-2. **Create a virtual environment** (recommended):
+2. **Create a virtual environment** :
    ```bash
    python -m venv venv
    ```
